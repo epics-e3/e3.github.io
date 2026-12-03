@@ -10,7 +10,7 @@ will not work if you don't have access to internal network.
 :::{code-block} console
 $ # Configure conda to use ESS packages (after installing conda/miniforge)
 $ conda config --prepend channels ess-conda-local
-$ conda config --set channel_alias https://artifactory.esss.lu.se/artifactory/api/conda
+$ conda config --set channel_alias https://artifactory.ess.eu/artifactory/api/conda
 $ conda config --set channel_priority strict
 $
 $ # Create and activate an environment with EPICS base and require
@@ -27,7 +27,7 @@ Configure your machine to find packages in the ESS conda channel:
 
 :::{code-block} console
 $ conda config --prepend channels ess-conda-local
-$ conda config --set channel_alias https://artifactory.esss.lu.se/artifactory/api/conda
+$ conda config --set channel_alias https://artifactory.ess.eu/artifactory/api/conda
 $ conda config --set channel_priority strict
 :::
 
@@ -39,7 +39,7 @@ like:
 channels:
   - ess-conda-local
   - conda-forge
-channel_alias: https://artifactory.esss.lu.se/artifactory/api/conda
+channel_alias: https://artifactory.ess.eu/artifactory/api/conda
 channel_priority: strict
 :::
 
